@@ -8,10 +8,9 @@ Visit the live website at: **[https://voidcodehub.github.io](https://voidcodehub
 
 ## Features
 
-- **Clean Dark Design**: Built with HTML5, Tailwind CSS, and Vanilla JavaScript matching the VoidCodeHub identity.
-- **Live Organization Repositories**: Automatically fetches public repositories from the GitHub API (`https://api.github.com/orgs/VoidCodeHub/repos`) with category filtering.
-- **Featured Project — SMOKE OS**: Connects to the GitHub Releases API of `VoidCodeHub/smoke-iso` for live ISO download links, SHA256 checksums, and quickstart guides.
-- **Zero Build Overhead**: Pure static site ready for GitHub Pages deployment.
+- **VoidCodeHub Identity**: Designed around the VoidCodeHub logo and dark cyan aesthetic.
+- **Live Repository Explorer**: Fetches public repositories directly from `https://api.github.com/orgs/VoidCodeHub/repos` with real-time search and platform category filtering (`Tools`, `Android`, `Windows`, `Linux`).
+- **Zero Build Step**: Pure static HTML, Tailwind CSS, and Vanilla JavaScript with `.nojekyll` enabled for instant GitHub Pages deployment.
 
 ---
 
