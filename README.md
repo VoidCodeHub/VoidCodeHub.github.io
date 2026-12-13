@@ -1,44 +1,32 @@
-# 🌫️ SMOKE-OS.github.io
+# VoidCodeHub.github.io
 
-Official repository for the **SMOKE OS** landing website and portal.
+Official organization portal and website for **[VoidCodeHub](https://github.com/VoidCodeHub)** — an open-source software hub for everyday tools, Android apps, Windows utilities, and Linux CLI projects.
 
-Visit the live website at: **[https://smoke-os.github.io](https://smoke-os.github.io)**
-
----
-
-## 🚀 Features
-
-- **Performance-First Design**: Built with clean HTML5, Tailwind CSS, and Vanilla JavaScript with zero server-side rendering overhead.
-- **Catppuccin Mocha / Smoke Dark Aesthetic**: Unified color palette matching SMOKE OS's default Kitty terminal and Hyprland desktop.
-- **Dynamic Release Tracking**: Automatically connects to the GitHub Releases API of `smoke-iso` to display the latest release metadata, file size, direct ISO download links, and SHA256 checksums.
-- **Interactive Keybindings Cheat Sheet**: Real-time search and filter for Hyprland dynamic tiling window manager shortcuts.
-- **Testing & Deployment Guides**: One-click copy for QEMU virtual machine test commands, USB flashing instructions, and source compilation recipes.
+Visit the live website at: **[https://voidcodehub.github.io](https://voidcodehub.github.io)**
 
 ---
 
-## 🛠️ Local Development
+## Features
 
-To test the website locally:
+- **Clean Dark Design**: Built with HTML5, Tailwind CSS, and Vanilla JavaScript matching the VoidCodeHub identity.
+- **Live Organization Repositories**: Automatically fetches public repositories from the GitHub API (`https://api.github.com/orgs/VoidCodeHub/repos`) with category filtering.
+- **Featured Project — SMOKE OS**: Connects to the GitHub Releases API of `VoidCodeHub/smoke-iso` for live ISO download links, SHA256 checksums, and quickstart guides.
+- **Zero Build Overhead**: Pure static site ready for GitHub Pages deployment.
+
+---
+
+## Local Development
 
 ```bash
-# Clone the repository
-git clone https://github.com/SMOKE-OS/SMOKE-OS.github.io.git
-cd SMOKE-OS.github.io
-
-# Start a local static file server (Python 3)
+git clone https://github.com/VoidCodeHub/VoidCodeHub.github.io.git
+cd VoidCodeHub.github.io
 python3 -m http.server 8080
 ```
 
-Then open `http://localhost:8080` in your web browser.
+Then open `http://localhost:8080` in your browser.
 
 ---
 
-## 🤝 Contributing
-
-Contributions to improve styling, documentation, or responsive behavior are welcome! Please submit an issue or pull request.
-
----
-
-## ⚖️ License
+## License
 
 Distributed under the [MIT License](LICENSE).

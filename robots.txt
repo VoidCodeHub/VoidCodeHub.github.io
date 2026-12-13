@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smoke-os.github.io/sitemap.xml
+Sitemap: https://voidcodehub.github.io/sitemap.xml

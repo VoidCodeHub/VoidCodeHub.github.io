@@ -1,13 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <defs>
-    <linearGradient id="smoke-fav" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#89B4FA" />
-      <stop offset="100%" stop-color="#CBA6F7" />
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="8" fill="#11111B"/>
-  <path d="M 22 10 C 20 7 15 6 12 7.5 C 8 9.5 8 13.5 12 15 C 16 16.5 22 16.5 22 21 C 22 25 17 27 12 26 C 9 25 8 23 8 21" 
-        stroke="url(#smoke-fav)" 
-        stroke-width="3" 
-        stroke-linecap="round"/>
+  <rect width="32" height="32" rx="8" fill="#0D1017"/>
+  <path d="M8.5 12L4.5 16L8.5 20" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23.5 12L27.5 16L23.5 20" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.2 10L15.3 21H17.8L21 10Z" fill="#06B6D4"/>
+  <path d="M10.5 9.5L16 23L21.5 9.5H18.6L16 16.5L13.4 9.5H10.5Z" fill="#FFFFFF"/>
 </svg>
